@@ -8,7 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
-<body>
+<body onload="getRandomQuote()">
     <div class="main-section" id="title">
         <h1 class="title-section-header">Charles Abonyi</h1>
         <p class="title-section-subtitle">Finding A Way Through</p>
@@ -108,6 +108,13 @@
              </div>
         </div> 
     </div>
+      </div>
+      <div class="main-section" id="random-quote-generator">
+        <div>
+            <div>Quote: <div id="random-quote-text"></div></div>
+            <div>Author: <div id="random-quote-author"></div></div>
+            <div onclick="getRandomQuote()">New Quote</div>
+        </div>
       </div>    
 </body>
 <style>
@@ -148,6 +155,7 @@ html, body{
 </style>
 
 <script src="./crapsgame/crapsgame.js"></script>
+<script src="./randomQuoteGenerator/randomQuoteGenerator.js"></script>
 <script type="text/javascript" src="./crapsgame/rollADie.js"></script>
 <script>
 
