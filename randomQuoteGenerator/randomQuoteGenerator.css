@@ -1,0 +1,29 @@
+#random-quote-generator {
+    text-align: center;
+    color: white;
+}
+
+#random-quote-title{
+    margin: 30vh 0 10vh 0;
+    font-size: 5vh;
+}
+
+#random-quote-text{
+    font-size: 4.5vh;
+    width: 60vw;
+    margin: 0 auto;
+}
+
+#random-quote-author{
+    font-size: 3vh;
+    margin: 1vh 0 10vh 0;
+}
+
+#new-random-quote {
+    font-size: 3vh;
+}
+
+#new-random-quote:hover {
+    cursor: pointer;
+    font-weight: bold;
+}
